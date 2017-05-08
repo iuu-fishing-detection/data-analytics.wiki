@@ -1,6 +1,6 @@
 In terminal, enter 
 
-    virtualenv virtualenvwrapper virtualenvwrapper.sh
+    which virtualenv virtualenvwrapper virtualenvwrapper.sh
 
 If virtualenv isn't installed, install virtualenv
 
